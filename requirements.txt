@@ -1,0 +1,8 @@
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+celery
+redis
+requests
+pytest
+pytest-django
